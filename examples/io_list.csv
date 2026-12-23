@@ -1,0 +1,5 @@
+Tag,Description,Type,Signal,Checkout,Expected,Result
+CV01_RUN_CMD,Conveyor run command,DO,24VDC,Force output,Motor starts,
+CV01_RUN_FB,Conveyor run feedback,DI,24VDC,Run motor,Feedback true,
+CV01_JAM,Conveyor jam sensor,DI,24VDC,Block sensor,Alarm after 3 s,
+CV01_ESTOP,E-stop healthy,DI,Safety,Press E-stop,Motor stops and fault 100,

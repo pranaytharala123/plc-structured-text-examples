@@ -1,0 +1,9 @@
+test_estop_forces_safe_state (test_conveyor_sim.ConveyorTests.test_estop_forces_safe_state) ... ok
+test_jam_fault_and_manual_recovery (test_conveyor_sim.ConveyorTests.test_jam_fault_and_manual_recovery) ... ok
+test_run_and_stop (test_conveyor_sim.ConveyorTests.test_run_and_stop) ... ok
+test_start_requires_permissives (test_conveyor_sim.ConveyorTests.test_start_requires_permissives) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK

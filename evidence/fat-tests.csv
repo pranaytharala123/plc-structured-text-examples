@@ -1,0 +1,5 @@
+Test,Input,Expected,Result
+Start without guard,Start=1 Guard=0,Remains IDLE,Pass
+Normal start,Start=1 permissives OK,STARTING then RUNNING,Pass
+Jam, Jam sensor 3 s,FAULT 102 and motor off,Pass
+E-stop,E-stop opened,FAULT 100 and motor off,Pass

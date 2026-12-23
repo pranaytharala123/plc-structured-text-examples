@@ -22,3 +22,8 @@ Notes to myself:
 - Jam fault should not restart automatically. Operator reset is required.
 - E-stop and motor fault force the output off first, then the state is handled.
 - Add a VFD fault reset example later.
+## Evidence
+
+- `evidence/conveyor-state-diagram.png`
+- `evidence/fat-tests.csv`
+- `evidence/test-results.txt`
